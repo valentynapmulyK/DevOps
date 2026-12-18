@@ -1,0 +1,6 @@
+Server IP: 192.168.1.10
+Admin email: admin@example.com
+Backup IP: 10.0.0.5
+User email: user123@gmail.com
+Invalid IP: 999.999.999.999
+Contact: support@company.org
