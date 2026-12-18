@@ -1,0 +1,44 @@
+PowerShell advanced completed
+Name: Мулик Валентина Петрівна
+
+=== Get-Process (first 5) ===
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName                                                  
+-------  ------    -----      -----     ------     --  -- -----------                                                  
+    252      17     4764      18684              7896   0 AggregatorHost                                               
+    514      34   129876     175344       0,64  19948   4 agy                                                          
+    287      20    11932      19632              4628   0 AISControlService                                            
+    392      23    17900      46188       1,88   2396   4 AppActions                                                   
+    510      66    51592      34284              7484   0 AppProvisioningPlugin                                        
+
+
+
+=== Get-Process CPU > 10 ===
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName                                                  
+-------  ------    -----      -----     ------     --  -- -----------                                                  
+    488      48   236856     305476      14,00  17968   4 Code                                                         
+   1060     101    34024     109128      74,61   7112   4 CrossDeviceService                                           
+    682      25     9460      39680      22,14  21436   4 ctfmon                                                       
+   1300      62   136436     193716     190,11   2148   4 Discord                                                      
+   1683      39   286832     310660   3 226,72  11380   4 Discord                                                      
+
+
+
+=== Get-Service (first 5) ===
+
+Status   Name               DisplayName                           
+------   ----               -----------                           
+Stopped  AarSvc_44a38f8     Agent Activation Runtime_44a38f8      
+Stopped  ADPSvc             Aggregated Data Platform Service      
+Running  AISpeechService    AISpeech Control Service              
+Stopped  ALG                Application Layer Gateway Service     
+Stopped  AppIDSvc           Application Identity                  
+
+
+
+=== Function ===
+Hello DevOps
+
+=== Notepad check ===
+Not running
