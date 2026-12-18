@@ -1,0 +1,9 @@
+Pipes and environment done
+
+vboxuser@Valentyna:~/DevOps$ echo $HOME
+/home/vboxuser
+vboxuser@Valentyna:~/DevOps$ echo $USER
+vboxuser
+vboxuser@Valentyna:~/DevOps$ export MY_VAR="DevOps Linux"
+vboxuser@Valentyna:~/DevOps$ echo $MY_VAR
+DevOps Linux
